@@ -1,0 +1,2 @@
+The transmitter stores parallel data in the TX FIFO. The UART transmitter reads data from the FIFO and converts it into serial data using a start bit, data bits, and stop bit.
+The UART receiver receives serial data, converts it back into parallel data, and stores the received data in the RX FIFO. The user logic can then read the received data from the FIFO.
