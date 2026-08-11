@@ -1,0 +1,6 @@
+The design can be simulated using tools such as:
+ModelSim
+QuestaSim
+Vivado Simulator
+Icarus Verilog
+GTKWave
